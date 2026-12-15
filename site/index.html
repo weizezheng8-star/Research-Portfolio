@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Research into spatial, wearable and human–AI interaction by Zezheng Wei.">
+  <meta name="theme-color" content="#ffffff">
+  <title>Zezheng Wei — Independent Research &amp; Design Archive</title>
+  <link rel="stylesheet" href="styles.css">
+  
+  <link rel="stylesheet" href="motion.css"><script defer src="motion.js"></script>
+  <script src="gallery.js" defer></script>
+  <link rel="stylesheet" href="archive.css">
+</head>
+<body data-case="portfolio-home">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead wrap">
+    <a class="wordmark" href="index.html" aria-current="page"><img src="assets/personal-logo.webp" alt="Personal mark" width="720" height="478" decoding="async">Zezheng Wei</a>
+    <nav aria-label="Main navigation">
+      <a href="projects.html">Projects</a>
+      <a href="research.html">Research</a>
+      <a href="publications.html">Publications</a>
+      <a href="cv.html">CV</a><a href="mailto:weizezheng2005@163.com">Email</a><a href="https://github.com/weizezheng8-star">GitHub</a>
+    </nav>
+  </header>
+  
+  <main id="main" class="wrap" tabindex="-1"><article class="atlas-home" id="identity">
+ <div class="personal-intro">
+  <div><h1>Imagine.<br>Explore.<br>Create.</h1>
+  <p>Human–Computer Interaction &amp; XR</p>
+  <p>I study how people interpret colour, movement and feedback from wearable and spatial interfaces.</p>
+  <small>Industrial Design undergraduate · Shandong University of Science and Technology</small>
+  <a href="#ifusion">Scroll to explore ↓</a></div>
+  <img src="assets/personal-logo.webp" alt="Zezheng Wei’s personal logo" width="720" height="478" decoding="async">
+ </div>
+ <nav class="page-rail" aria-label="Portfolio sections"><a href="#identity" aria-label="Introduction" aria-current="location"></a><a href="#ifusion" aria-label="i.Fusion" ></a><a href="#color-touch" aria-label="COLOR TOUCH" ></a><a href="#strollmate" aria-label="StrollMate" ></a><a href="#softgrow" aria-label="SOFTGROW" ></a><a href="#vspider" aria-label="VSPIDER" ></a><span>01 / 06</span></nav>
+ <div class="project-scroll"><section id="ifusion" class="project-view"><a href="projects/ifusion.html">
+ <img src="assets/peach-night.webp" alt="The illuminated pavilion at Center 66, Wuxi" width="1440" height="1081" decoding="async">
+ <div><h2>i.Fusion.</h2><p>XR & Computational Design</p><p class="project-summary">A collaborative series exploring how designers move from parametric models to shared XR environments, robotically fabricated parts and built installations.</p><span>Explore project ↗</span></div>
+ </a></section><section id="color-touch" class="project-view"><a href="projects/color-touch.html">
+ <img src="assets/ct-cover.webp" alt="Palm and back views of the COLOR TOUCH wearable concept" width="3200" height="1131" loading="lazy" decoding="async">
+ <div><h2>COLOR TOUCH.</h2><p>Accessible Color Sensing</p><p class="project-summary">When should a wearable withhold a colour label? I compared seven methods on the same 60 bench trials to see how often each gave a wrong answer or declined to answer.</p><span>Explore project ↗</span></div>
+ </a></section><section id="strollmate" class="project-view"><a href="projects/strollmate.html">
+ <img src="assets/strollmate-render.webp" alt="Community robot with angled screen and ring handle" width="2800" height="1750" loading="lazy" decoding="async">
+ <div><h2>StrollMate.</h2><p>Designed for Connection</p><p class="project-summary">A companion robot concept for older residents. Design scenarios explore how a neighbourhood walk could lead to a conversation or a shared activity.</p><span>Explore project ↗</span></div>
+ </a></section><section id="softgrow" class="project-view"><a href="projects/softgrow.html">
+ <img src="assets/softgrow-chamber.webp" alt="Cultivation chamber with a raised control console and transparent door" width="1600" height="749" loading="lazy" decoding="async">
+ <div><h2>SOFTGROW.</h2><p>Mycelium Cultivation System</p><p class="project-summary">What if the lining of a rehabilitation brace could be replaced without discarding the frame? I compared mycelium samples across three container shapes and developed the original chamber into a modular V12 CAD design.</p><span>Explore project ↗</span></div>
+ </a></section><section id="vspider" class="project-view"><a href="projects/vspider.html">
+ <img src="assets/vspider-form.webp" alt="Six-legged robot concept" width="1600" height="900" loading="lazy" decoding="async">
+ <div><h2>VSPIDER.</h2><p>Robotic Reconnaissance</p><p class="project-summary">A six-legged robot concept for exploring earthquake debris. Interface studies examine how an operator could use camera views to choose the next move.</p><span>Explore project ↗</span></div>
+ </a></section></div>
+ <a class="other-link" href="other-works.html">Other Works ↗</a>
+ </article>
+ <script>
+ (() => {
+ const rail=document.querySelector('.page-rail')
+ const panels=[document.querySelector('.personal-intro'),...document.querySelectorAll('.project-view')]
+ let active=-1
+ function update(){
+ const i=panels.reduce((n,p,j)=>p.getBoundingClientRect().top<=innerHeight*.42?j:n,0)
+ if(i===active)return
+ rail.children[active<0?0:active].removeAttribute('aria-current')
+ rail.children[i].setAttribute('aria-current','location')
+ rail.lastElementChild.textContent='0'+(i+1)+' / 06'
+ active=i
+ }
+ addEventListener('scroll',update,{passive:true})
+ addEventListener('resize',update)
+ update()
+ })()
+ </script></main>
+  <footer class="wrap site-footer">
+    <p>Zezheng Wei <span>·</span> Research &amp; design</p>
+    <div><a href="mailto:weizezheng2005@163.com">Email</a><a href="https://github.com/weizezheng8-star">GitHub</a></div>
+  </footer>
+</body>
+</html>

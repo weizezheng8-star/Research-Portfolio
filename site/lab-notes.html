@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Documented prototype and material observations.">
+  <meta name="theme-color" content="#ffffff">
+  <title>Lab Notes | Zezheng Wei</title>
+  <link rel="stylesheet" href="styles.css">
+  
+  <link rel="stylesheet" href="motion.css"><script defer src="motion.js"></script>
+  <script src="gallery.js" defer></script>
+  <link rel="stylesheet" href="archive.css">
+</head>
+<body data-case="">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead wrap">
+    <a class="wordmark" href="index.html"><img src="assets/personal-logo.webp" alt="Personal mark" width="720" height="478" decoding="async">Zezheng Wei</a>
+    <nav aria-label="Main navigation">
+      <a href="projects.html">Projects</a>
+      <a href="research.html" aria-current="page">Research</a>
+      <a href="publications.html">Publications</a>
+      <a href="cv.html">CV</a>
+    </nav>
+  </header>
+  
+  <main id="main" class="wrap" tabindex="-1"><header class="inner-intro"><h1>Lab Notes</h1><p>Experiments, Prototypes &amp; Iterations.</p></header><section class="theme-row" id="hardware"><img src="assets/color-touch-bench.webp" alt="Earlier circuit simulation with a substitute sensor" width="1600" height="979" loading="lazy" decoding="async"><div><p>COLOR TOUCH</p><h2>What can the bench setup show?</h2><p>3 December 2026 · V0.5 detected both I2C addresses, yet initialization stopped at the OLED and some RGBC outputs were zero. After isolating the display and separating the buses, V0.6 displayed four channels. V0.7 added RGB feedback. The illustration is the earlier wiring simulation.</p><h3>Iteration and limitations</h3><p>Two 11-byte iPhone reads yielded raw R/G/B/C values of 291/268/161/739 and 519/470/272/1306. These are packet-decoding checks with uncontrolled sample conditions. During enclosure fitting, the board would not seat fully and light was visible along an edge. The subsequent adapter widened the optical opening from 12 × 19 to 15 × 19 mm.</p><h3>Next step</h3><p>Test fit with the full seven-pin header and compare ambient-light leakage at fixed distance. Fit and sealing after the revision still require measurement.</p><a href="projects/color-touch.html">View project ↗</a></div></section><section class="theme-row" id="containers"><img src="assets/softgrow-experimental-design.webp" alt="Original observation board with three container shapes and dried specimens" width="3260" height="1368" loading="lazy" decoding="async"><div><p>SOFTGROW</p><h2>How does growth differ across container shapes?</h2><p>The board follows three geometries on days 1, 3, 5 and 7. The photographs document differences in surface coverage, edges and vertical distribution, followed by three dried forms.</p><h3>Iteration and limitations</h3><p>Broad specimens suggested shallow trays as a design direction. The photographs alone cannot establish a repeatable shape effect.</p><h3>Next step</h3><p>Record independent replicates and environmental conditions before comparing geometries quantitatively.</p><a href="projects/softgrow.html">View project ↗</a></div></section><section class="theme-row" id="transfer"><img src="assets/softgrow-assembly.webp" alt="V12 CAD assembly showing stacked chambers and shared press" width="1280" height="720" loading="lazy" decoding="async"><div><p>SOFTGROW</p><h2>How could a formed sheet reach the press?</h2><p>I refined the original single chamber into a stacked system. The V12 CAD walkthrough shows a transfer board and shared manual press.</p><h3>Iteration and limitations</h3><p>The board supports the sheet during transfer. The design makes sheet handling visible for review, while tear resistance and roller feeding await physical testing.</p><h3>Next step</h3><p>Observe handling with real sheets before setting tolerances or claiming performance.</p><a href="projects/softgrow.html">View project ↗</a></div></section><section class="theme-row" id="park"><img src="assets/smart-scene-1.webp" alt="Park model from the Unity system recording" width="1000" height="526" loading="lazy" decoding="async"><div><p>Smart Control E</p><h2>Can an operator move from park overview to equipment detail?</h2><p>The 11.89-second screen recording opens on a park overview. At 00:02 an information panel appears over the model. By 00:08 the viewpoint has changed; at 00:11 the view reaches a photovoltaic canopy. I led the project and designed navigation between those views.</p><h3>Iteration and limitations</h3><p>The recording demonstrates access to equipment information. It supplies no field measurement of control latency, energy savings or forecast accuracy.</p><h3>Next step</h3><p>Test whether an operator can locate equipment and return to the overview without assistance.</p><a href="projects/smart-control-e.html">View project ↗</a></div></section></main>
+  <footer class="wrap site-footer">
+    <p>Zezheng Wei <span>·</span> Research &amp; design</p>
+    <div><a href="mailto:weizezheng2005@163.com">Email</a><a href="https://github.com/weizezheng8-star">GitHub</a></div>
+  </footer>
+</body>
+</html>
