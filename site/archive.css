@@ -222,3 +222,4 @@ body[data-case="portfolio-home"] .masthead nav{gap:clamp(14px,2.5vw,36px)}
 .original-request{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:16px;margin:40px 0;padding:24px 0;border-top:1px solid #ddd;font:16px/1.5 Arial,sans-serif}
 .original-request p{font-size:15px;color:#555;margin:5px 0 0}
 .original-request a{text-decoration:underline;text-underline-offset:4px}
+.original-request nav{display:flex;flex-wrap:wrap;gap:16px 30px}.original-request nav a:first-child{font-weight:600}
