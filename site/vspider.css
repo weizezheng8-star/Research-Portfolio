@@ -8,3 +8,4 @@
 .vp-grid>figure{display:flex;flex-direction:column}
 .vp-grid>figure img{flex:1;min-height:0;object-fit:contain}
 @media(max-width:700px){.vp-grid{display:block}.vp header{display:block}.vp p{margin-top:12px}.vp-grid>figure{display:block}}
+.vp h2{font:500 clamp(28px,3vw,46px)/1.1 Arial,sans-serif;letter-spacing:-.05em;margin:55px 0 24px;padding-top:26px;border-top:1px solid #ccc}
