@@ -3,13 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="A hexapod robot and operator-interface concept for surveying rubble and relaying information to rescue teams.">
+  <meta name="description" content="Clay renders of a six-legged robot model in Blender.">
   <meta name="theme-color" content="#ffffff">
-  <title>VSPIDER | Zezheng Wei</title>
+  <title>VSPIDER — Blender modelling</title>
   <link rel="stylesheet" href="../styles.css">
   
   <link rel="stylesheet" href="../motion.css"><script defer src="../motion.js"></script>
   <script src="../gallery.js" defer></script>
+  <link rel="stylesheet" href="../vspider.css">
   <link rel="stylesheet" href="../archive.css">
 </head>
 <body data-case="vspider">
@@ -23,103 +24,13 @@
       <a href="../cv.html">CV</a>
     </nav>
   </header>
-  <div class="register wrap"><a href="../projects.html#vspider"> 04　Remote robot operation</a><span>Concept and interface studies</span></div>
-  <main id="main" class="wrap" tabindex="-1">
-      <article class="portfolio-study study-vspider">
-      <p class="back"><a href="../projects.html">All work</a></p>
-      <header class="folio-hero minimal-hero">
-        <div class="folio-title"><h1>VSPIDER</h1><p>Robotic Reconnaissance</p></div>
-        <div class="work-image image-vspider" style="background:#ffffff;view-transition-name:cover-vspider"><img src="../assets/vspider-form.webp" alt="Six-legged robot concept" width="1600" height="900" decoding="async"><img src="../assets/vspider-console.webp" alt="Concept operator interface" width="1600" height="900" decoding="async"></div>
-      </header>
-      <aside class="pathway"><h2>Who decides where to move?</h2><div><ol><li><svg viewBox="0 0 96 80" aria-hidden="true"><path d="M13 64L31 33L59 49L80 15M64 15H80V31" stroke="currentColor" stroke-width="3" fill="none"/></svg>Plan route</li><li><svg viewBox="0 0 96 80" aria-hidden="true"><path d="M32 25H64V53H32ZM32 28L16 18L6 31M64 28L80 18L90 31M32 39H13L5 49M64 39H83L91 49M32 50L19 57L13 70M64 50L77 57L83 70" stroke="currentColor" stroke-width="3" fill="none"/></svg>Deploy robot</li><li><svg viewBox="0 0 96 80" aria-hidden="true"><path d="M9 13H87V58H9ZM48 58V68M30 68H66M18 48L35 31L51 42L63 30L79 48" stroke="currentColor" stroke-width="3" fill="none"/></svg>Receive view</li><li><svg viewBox="0 0 96 80" aria-hidden="true"><path d="M10 61L34 37L54 56L82 15M65 18L82 15L84 32M34 37L22 13M16 8L28 19M28 8L16 19" stroke="currentColor" stroke-width="3" fill="none"/></svg>Revise route</li></ol><p>↳ Proposed control loop · The operator reviews the camera view before choosing the next move. The robot and PC interface have not been tested in a rescue deployment.</p></div></aside>
-      <p class="folio-summary">A hexapod robot and operator-interface concept for surveying rubble and relaying information to rescue teams.</p>
-      <section class="record-meta"><h2>Technical details &amp; contribution</h2><p class="full-title">VSPIDER · Reconnaissance and communication in confined disaster spaces</p><dl class="case-meta folio-meta"><div><dt>My role</dt><dd>Documented the research framing, system concept and operator workflow.</dd></div><div><dt>Key methods</dt><dd>Case analysis, hexapod form studies, operator workflow mockups</dd></div><div><dt>Project stage</dt><dd>Robot concept + operator mockups</dd></div><div><dt>Key evidence</dt><dd>Hexapod drawings and three concept console views</dd></div></dl></section>
-      
-      
-      
-      
-      <div class="case-layout">
-        <nav class="toc" aria-label="On this page">
-          <h2>On this page</h2>
-          <a href="#reconnaissance-brief">Reconnaissance brief</a><a href="#hexapod-form-exploration">Hexapod form exploration</a><a href="#mission-and-operator-actions">Mission and operator actions</a><a href="#operator-review-and-communication">Operator review and communication</a><a href="#robot-concept">Robot concept</a><a href="#field-validation-needs">Field validation needs</a><a href="#my-contribution">My contribution</a>
-          
-        </nav>
-        <div class="case-content"><section class="case-section" id="reconnaissance-brief">
-    <h2>Reconnaissance brief</h2>
-    <p>After a collapse, narrow openings and uncertain structural conditions can limit human access. VSPIDER explores how a reconnaissance robot could give a rescue team more information before it enters a confined area.</p>
-    
-    
-    
-  </section><section class="case-section" id="hexapod-form-exploration">
-    <h2>Hexapod form exploration</h2>
-    <p>The project used desk research, case analysis and product comparisons to identify three design needs: access to confined routes, environmental sensing and a reliable communication relay. Sketches examine a spider-inspired body and multi-joint legs.</p>
-    
-    
-    <div class="figures single"><figure class="figure">
-    <a class="image-link tone-sand" href="../assets/vspider-sketch.webp" data-zoom>
-      <img src="../assets/vspider-sketch.webp" alt="VSPIDER sketch explorations for the body and legs" width="843" height="1128" loading="lazy" decoding="async">
-    </a>
-    <figcaption>Original body and leg-form studies.</figcaption>
-  </figure></div>
-  </section><section class="case-section" id="mission-and-operator-actions">
-    <h2>Mission and operator actions</h2>
-    <p>The concept links a field robot, a relay terminal and an operator at a command station. The mockups show how video, environmental readings, suspected targets and route information could be reviewed together.</p>
-    
-    
-    <div class="flow-block"><h3>Proposed mission flow</h3>
-    <ol class="flow"><li><strong>Deploy</strong><span>Assign a reconnaissance task from a safe boundary.</span></li><li><strong>Survey</strong><span>Inspect the corridor camera view and simulated environmental readings.</span></li><li><strong>Locate</strong><span>Mark a suspected target on the illustrative route map.</span></li><li><strong>Relay</strong><span>Send observations and candidate locations to the operator.</span></li><li><strong>Review</strong><span>Use the operator interface to consider possible access routes.</span></li></ol></div>
-  </section><section class="case-section" id="operator-review-and-communication">
-    <h2>Operator review and communication</h2>
-    <p>The proposed design combines a six-legged drive chassis, a multimodal sensor head, central computation, a protective guard and a communications relay. The control interface organizes information into hazard, target, relay and route views.</p>
-    
-    
-    <div class="figures lead-pair"><figure class="figure">
-    <a class="image-link tone-ink" href="../assets/vspider-console.webp" data-zoom>
-      <img src="../assets/vspider-console.webp" alt="Dark control interface mockup with a route map and sensor panels" width="1600" height="900" loading="lazy" decoding="async">
-    </a>
-    <figcaption>Original path-planning interface mockup. Readings and map content illustrate the proposed interface.</figcaption>
-  </figure><figure class="figure">
-    <a class="image-link tone-ink" href="../assets/vspider-mission-overview.webp" data-zoom>
-      <img src="../assets/vspider-mission-overview.webp" alt="Operator mockup with a camera view of a confined corridor and surrounding data panels" width="1600" height="900" loading="lazy" decoding="async">
-    </a>
-    <figcaption>Mission overview mockup showing video and system status in a single view.</figcaption>
-  </figure><figure class="figure">
-    <a class="image-link tone-ink" href="../assets/vspider-relay-view.webp" data-zoom>
-      <img src="../assets/vspider-relay-view.webp" alt="Operator interface mockup with a schematic network and connection information" width="1600" height="900" loading="lazy" decoding="async">
-    </a>
-    <figcaption>Communication-relay mockup showing how the operator might monitor a connection and receive updates.</figcaption>
-  </figure></div>
-  </section><section class="case-section" id="robot-concept">
-    <h2>Robot concept</h2>
-    <p>The project produced form studies, robot visualizations and a scenario walkthrough from deployment to reporting findings to a command station.</p>
-    
-    
-    
-  </section><section class="case-section" id="field-validation-needs">
-    <h2>Field validation needs</h2>
-    <p>The walkthrough illustrates the intended workflow. Mobility, localization and communication reliability would need validation in representative environments before the concept could inform operational decisions.</p>
-    
-    
-    
-  </section><section class="case-section" id="my-contribution">
-    <h2>My contribution</h2>
-    <p>My portfolio presents the research framing, form development, system concept and operator workflow. The source pages provide no itemized collaborator credits.</p>
-    
-    
-    
-  </section>
-          
-          
-          <p class="source-note">Portfolio pp. 19–22.</p>
-        </div>
-      </div>
-      
-      
-      <nav class="case-end" aria-label="Continue exploring work">
-        <a href="../projects.html">All work</a><a href="xr-create.html">Next project <strong>XR CREATE</strong></a>
-      </nav>
-      </article>
-    </main>
+  <div class="register wrap"><a href="../projects.html#vspider"> 04　Blender modelling</a><span>3D model</span></div>
+  <main id="main" class="wrap" tabindex="-1"><article class="vp">
+      <header><h1>VSPIDER</h1><p>Blender · 3D modelling<br>Hexapod robot</p></header>
+      <figure><img src="../assets/vspider-form.webp" alt="VSPIDER · 01 / Three-quarter view" width="1920" height="1129" decoding="async"><figcaption>01 / Three-quarter view</figcaption></figure>
+      <div class="vp-grid"><figure><img src="../assets/vspider-plan.webp" alt="VSPIDER · 02 / Top view" width="1920" height="1920" decoding="async"><figcaption>02 / Top view</figcaption></figure><div><figure><img src="../assets/vspider-front.webp" alt="VSPIDER · 03 / Front view" width="1920" height="1200" decoding="async"><figcaption>03 / Front view</figcaption></figure><figure><img src="../assets/vspider-side.webp" alt="VSPIDER · 04 / Side view" width="1920" height="1200" decoding="async"><figcaption>04 / Side view</figcaption></figure></div></div>
+      <figure><img src="../assets/vspider-detail.webp" alt="VSPIDER · 05 / Shell and leg joints" width="1920" height="1129" decoding="async"><figcaption>05 / Shell and leg joints</figcaption></figure>
+      <a href="../projects.html">← All projects</a></article></main>
   <footer class="wrap site-footer">
     <p>Zezheng Wei <span>·</span> Research &amp; design</p>
     <div><a href="mailto:weizezheng2005@163.com">Email</a><a href="https://github.com/weizezheng8-star">GitHub</a></div>

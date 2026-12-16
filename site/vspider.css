@@ -1,0 +1,10 @@
+.vp{max-width:1320px;margin:36px auto 72px;color:#181818;font:16px/1.4 Arial,sans-serif}
+.vp header{display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:12px;margin-bottom:28px}
+.vp h1{font:600 clamp(46px,7vw,98px)/.95 Arial,sans-serif;letter-spacing:-.07em;margin:0}
+.vp p,.vp figure{margin:0}
+.vp img{display:block;width:100%;height:auto;background:#f3f3f2}
+.vp figcaption{font:14px/1.5 Arial,sans-serif;color:#555;margin:10px 0 28px}
+.vp-grid{display:grid;grid-template-columns:1.32fr 1fr;gap:24px}
+.vp-grid>figure{display:flex;flex-direction:column}
+.vp-grid>figure img{flex:1;min-height:0;object-fit:contain}
+@media(max-width:700px){.vp-grid{display:block}.vp header{display:block}.vp p{margin-top:12px}.vp-grid>figure{display:block}}
