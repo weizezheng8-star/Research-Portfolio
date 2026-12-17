@@ -239,3 +239,14 @@ body[data-case="portfolio-home"] .masthead nav{gap:clamp(14px,2.5vw,36px)}
 .personal-intro nav{gap:0 14px}
 .atlas-home .personal-intro nav a{font-size:14px}
 }
+
+.supporting-notes{padding-block:1.25rem;border-block:1px solid #ccc;margin-block:2rem}
+.supporting-notes summary{cursor:pointer;font:500 1.1rem/1.45 var(--sans)}
+@media(min-width:900px){
+.atlas-home :is(#robotic-fabrication,#vspider,#smart-control-e).project-view{min-height:0;padding:3rem 0;border-bottom:1px solid #ddd}
+.atlas-home :is(#robotic-fabrication,#vspider,#smart-control-e).project-view a{display:grid;grid-template-columns:46% 1fr;align-items:center;gap:5%}
+.atlas-home :is(#robotic-fabrication,#vspider,#smart-control-e).project-view img{max-height:40vh;object-fit:contain}
+.atlas-home :is(#robotic-fabrication,#vspider,#smart-control-e).project-view div{display:block;padding:0}
+.atlas-home :is(#robotic-fabrication,#vspider,#smart-control-e) h2{font-size:clamp(32px,4vw,62px)}
+.atlas-home :is(#robotic-fabrication,#vspider,#smart-control-e) .project-summary{margin-top:12px}
+}
