@@ -223,3 +223,19 @@ body[data-case="portfolio-home"] .masthead nav{gap:clamp(14px,2.5vw,36px)}
 .original-request p{font-size:15px;color:#555;margin:5px 0 0}
 .original-request a{text-decoration:underline;text-underline-offset:4px}
 .original-request nav{display:flex;flex-wrap:wrap;gap:16px 30px}.original-request nav a:first-child{font-weight:600}
+
+.atlas-home .personal-intro{grid-template-columns:7fr 5fr;padding-block:clamp(32px,5vw,84px)}
+.personal-intro h1{font-size:clamp(42px,7vw,104px)}
+.personal-intro img{width:58%}
+.personal-intro p+p{max-width:55ch;color:#333}
+.credentials,.personal-intro nav{display:flex;flex-wrap:wrap;gap:6px 22px}
+.credentials{margin-top:22px;border-top:1px solid #ddd;padding-top:15px;font:15px/1.6 var(--sans)}
+.tier,.ledger .tier{font:500 clamp(22px,2.5vw,38px)/1.2 var(--sans);letter-spacing:-.04em;border-top:1px solid;padding-top:16px;margin:36px 0 12px}
+.atlas-home #color-touch.project-view{padding-top:3svh}
+@media(max-width:720px){
+.atlas-home .personal-intro{display:block;position:relative}
+.personal-intro img{width:20%;top:28px;right:0;position:absolute}
+.personal-intro h1{font-size:10vw}
+.personal-intro nav{gap:0 14px}
+.atlas-home .personal-intro nav a{font-size:14px}
+}
