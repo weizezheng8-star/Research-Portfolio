@@ -71,3 +71,7 @@
 .visit .sm-body img[src*="form"]{height:370px}
 .sm-body dl div{grid-template-columns:100px 1fr}
 }
+
+.visit .sm-data h3:not(figure h3){margin:2rem 0 .65rem}
+.visit .sm-data p,.visit .sm-data aside,.visit #computational-analysis+section>p{max-width:76ch}
+.visit .sm-data #processing,.visit #design-evolution{margin-top:2rem}
